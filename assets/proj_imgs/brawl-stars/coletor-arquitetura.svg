@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1250 580" width="1250" height="580">
+<rect width="1250" height="580" fill="#FFFFFF"/>
+<defs>
+  <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#4A5562"/></marker>
+  <marker id="seta_vermelha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#B3412F"/></marker>
+</defs>
+<rect x="30" y="130" width="230" height="250" rx="12" fill="#FFFFFF" stroke="#D5DAE0" stroke-width="1.5"/>
+<text x="145.0" y="162" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#1D2733" text-anchor="middle" >API oficial do Brawl Stars</text>
+<text x="145.0" y="182" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5B6673" text-anchor="middle" >pública e gratuita, com chave</text>
+<circle cx="56" cy="214" r="3.5" fill="#12355B"/>
+<text x="70" y="218" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#1D2733" text-anchor="start" >rankings por país</text>
+<circle cx="56" cy="244" r="3.5" fill="#12355B"/>
+<text x="70" y="248" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#1D2733" text-anchor="start" >clubes e seus membros</text>
+<circle cx="56" cy="274" r="3.5" fill="#12355B"/>
+<text x="70" y="278" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#1D2733" text-anchor="start" >perfil do jogador</text>
+<circle cx="56" cy="304" r="3.5" fill="#12355B"/>
+<text x="70" y="308" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#1D2733" text-anchor="start" >últimas 25 batalhas</text>
+<text x="145.0" y="356" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#B3412F" text-anchor="middle" >sem histórico: só o agora</text>
+<text x="145.0" y="406" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#5B6673" text-anchor="middle" >chamadas saem por um proxy</text>
+<text x="145.0" y="422" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#5B6673" text-anchor="middle" >de IP fixo (a chave exige IP cadastrado)</text>
+<rect x="320" y="40" width="400" height="420" rx="14" fill="#F6F7F9" stroke="#D5DAE0" stroke-width="1.5"/>
+<text x="342" y="72" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#1D2733" text-anchor="start" >Raspberry Pi em casa</text>
+<text x="342" y="92" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5B6673" text-anchor="start" >Apache Airflow em Docker</text>
+<rect x="342" y="118" width="356" height="74" rx="10" fill="#12355B" stroke="none" stroke-width="1.5"/>
+<text x="360" y="147" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start" >Painel e novatos</text>
+<text x="680" y="147" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#BFD3EA" text-anchor="end" >segunda, 5h</text>
+<text x="360" y="171" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#DCE6F2" text-anchor="start" >rankings e clubes de 10 países, e contas novas</text>
+<rect x="342" y="208" width="356" height="74" rx="10" fill="#12355B" stroke="none" stroke-width="1.5"/>
+<text x="360" y="237" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start" >Batalhas da amostra</text>
+<text x="680" y="237" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#BFD3EA" text-anchor="end" >todo dia, 6h</text>
+<text x="360" y="261" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#DCE6F2" text-anchor="start" >as 25 últimas batalhas de cada jogador</text>
+<rect x="342" y="298" width="356" height="74" rx="10" fill="#12355B" stroke="none" stroke-width="1.5"/>
+<text x="360" y="327" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start" >Perfis da amostra</text>
+<text x="680" y="327" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#BFD3EA" text-anchor="end" >domingo, 7h30</text>
+<text x="360" y="351" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#DCE6F2" text-anchor="start" >troféus, nível, vitórias e brawlers</text>
+<rect x="342" y="390" width="356" height="50" rx="10" fill="#FFFFFF" stroke="#D5DAE0" stroke-width="1.5"/>
+<text x="520.0" y="412" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#1D2733" text-anchor="middle" >cópia local por 7 dias</text>
+<text x="520.0" y="429" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#5B6673" text-anchor="middle" >só apaga o que já chegou inteiro na nuvem</text>
+<path d="M262,255.0 L294,255.0 L294,155.0 L338,155.0" fill="none" stroke="#4A5562" stroke-width="1.6" marker-end="url(#seta)"/>
+<path d="M262,255.0 L294,255.0 L294,245.0 L338,245.0" fill="none" stroke="#4A5562" stroke-width="1.6" marker-end="url(#seta)"/>
+<path d="M262,255.0 L294,255.0 L294,335.0 L338,335.0" fill="none" stroke="#4A5562" stroke-width="1.6" marker-end="url(#seta)"/>
+<rect x="840" y="40" width="230" height="420" rx="14" fill="#F6F7F9" stroke="#D5DAE0" stroke-width="1.5"/>
+<text x="860" y="72" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#1D2733" text-anchor="start" >Cloudflare R2</text>
+<text x="860" y="92" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5B6673" text-anchor="start" >data lake · 10 GB grátis</text>
+<path d="M862,131 v132 a93.0,9 0 0 0 186,0 v-132" fill="#EEF1F4" stroke="#AEB6C0" stroke-width="1.5"/><ellipse cx="955.0" cy="131" rx="93.0" ry="9" fill="#FFFFFF" stroke="#AEB6C0" stroke-width="1.5"/>
+<text x="955.0" y="174" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#1D2733" text-anchor="middle" >raw/</text>
+<text x="955.0" y="198" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5B6673" text-anchor="middle" >a resposta inteira</text>
+<text x="955.0" y="216" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5B6673" text-anchor="middle" >da API, sem filtrar</text>
+<text x="955.0" y="240" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1D2733" text-anchor="middle" >uma pasta por dia</text>
+<path d="M862,311 v112 a93.0,9 0 0 0 186,0 v-112" fill="#EEF1F4" stroke="#AEB6C0" stroke-width="1.5"/><ellipse cx="955.0" cy="311" rx="93.0" ry="9" fill="#FFFFFF" stroke="#AEB6C0" stroke-width="1.5"/>
+<text x="955.0" y="352" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#1D2733" text-anchor="middle" >painel/</text>
+<text x="955.0" y="376" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5B6673" text-anchor="middle" >a lista de jogadores</text>
+<text x="955.0" y="394" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5B6673" text-anchor="middle" >e a amostra fixa</text>
+<path d="M722,200 L858,200" fill="none" stroke="#4A5562" stroke-width="1.6" marker-end="url(#seta)"/>
+<text x="780.0" y="190" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#5B6673" text-anchor="middle" >grava o bruto</text>
+<path d="M726,380 L858,380" fill="none" stroke="#4A5562" stroke-width="1.6" marker-end="url(#seta)" marker-start="url(#seta)"/>
+<text x="780.0" y="352" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#5B6673" text-anchor="middle" >lê e atualiza</text>
+<text x="780.0" y="368" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#5B6673" text-anchor="middle" >a amostra</text>
+<rect x="1110" y="170" width="120" height="140" rx="12" fill="#FFFFFF" stroke="#9AA4AF" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="1170.0" y="228" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#5B6673" text-anchor="middle" >Databricks</text>
+<text x="1170.0" y="250" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#8A94A0" text-anchor="middle" >próximas</text>
+<text x="1170.0" y="266" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#8A94A0" text-anchor="middle" >etapas</text>
+<path d="M1072,240.0 L1106,240.0" fill="none" stroke="#9AA4AF" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#seta)"/>
+<rect x="840" y="490" width="230" height="66" rx="10" fill="#FBEDEA" stroke="#B3412F" stroke-width="1.5"/>
+<text x="955.0" y="518" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#B3412F" text-anchor="middle" >Telegram</text>
+<text x="955.0" y="538" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#B3412F" text-anchor="middle" >aviso no celular se uma rotina falhar</text>
+<path d="M520.0,462 L520.0,523.0 L836,523.0" fill="none" stroke="#B3412F" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#seta_vermelha)"/>
+<text x="532.0" y="515.0" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#B3412F" text-anchor="start" >falhou depois de 2 novas tentativas</text>
+<rect x="30" y="546" width="22" height="14" rx="3" fill="#12355B" stroke="none" stroke-width="1.5"/>
+<text x="60" y="558" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5B6673" text-anchor="start" >rotina agendada</text>
+<rect x="185" y="546" width="22" height="14" rx="3" fill="#EEF1F4" stroke="#AEB6C0" stroke-width="1.5"/>
+<text x="215" y="558" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5B6673" text-anchor="start" >dado guardado</text>
+<rect x="330" y="546" width="22" height="14" rx="3" fill="#FFFFFF" stroke="#9AA4AF" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="360" y="558" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5B6673" text-anchor="start" >próxima etapa</text>
+</svg>
